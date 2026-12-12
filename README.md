@@ -1,7 +1,7 @@
 # mcp-rupiah
 
 <!-- ezk:badges -->
-[![npm](https://img.shields.io/npm/v/mcp-rupiah?color=c2410c)](https://www.npmjs.com/package/mcp-rupiah) [![CI](https://github.com/EzkielynaGroup/mcp-rupiah/actions/workflows/test.yml/badge.svg)](https://github.com/EzkielynaGroup/mcp-rupiah/actions/workflows/test.yml) [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.EzkielynaGroup%2Fmcp--rupiah-1f6feb)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.EzkielynaGroup/mcp-rupiah) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![npm](https://img.shields.io/npm/v/mcp-rupiah?color=c2410c)](https://www.npmjs.com/package/mcp-rupiah) [![CI](https://github.com/EzkielynaGroup/mcp-rupiah/actions/workflows/test.yml/badge.svg)](https://github.com/EzkielynaGroup/mcp-rupiah/actions/workflows/test.yml) [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.EzkielynaGroup%2Fmcp--rupiah-1f6feb)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.EzkielynaGroup/mcp-rupiah) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Powered by Ezkielyna API](https://ezkielyna.store/badge/powered-by-ezkielyna.svg)](https://ezkielyna.store/)
 <!-- /ezk:badges -->
 
 An [MCP](https://modelcontextprotocol.io) server with **Rupiah and Indonesian number tools** for your AI assistant: *terbilang* (number to Indonesian words), Rupiah formatting, parsing messy amounts like `Rp 1.250.000,-` or `1,5 jt`, and an Indonesian VAT (**PPN**) calculator that follows the 2025+ rules. Offline, exact decimal math, no API key, no dependencies.
